@@ -13,7 +13,7 @@ mock="<script>const testStore=new Map();Object.defineProperty(window,'localStora
 html=html.replace('<body>','<body>'+mock,1)
 with sync_playwright() as p:
  browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM'),args=['--no-sandbox'])
- page=browser.new_page(viewport={'width':1280,'height':900});page.set_default_timeout(4000);errors=[];requests=[]
+ page=browser.new_page(locale='zh-CN',viewport={'width':1280,'height':900});page.set_default_timeout(4000);errors=[];requests=[]
  page.on('pageerror',lambda e:errors.append(str(e)));page.on('request',lambda r:requests.append(r.url));page.on('dialog',lambda d:d.accept())
  page.set_content(html,wait_until='domcontentloaded',timeout=10000)
  assert '执行计划' in page.locator('#panel').inner_text()

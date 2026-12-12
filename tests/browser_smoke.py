@@ -10,7 +10,7 @@ threading.Thread(target=server.serve_forever,daemon=True).start()
 base=f'http://127.0.0.1:{server.server_port}'
 with sync_playwright() as p:
     browser=p.chromium.launch(executable_path=os.environ.get('CHROMIUM'),args=['--no-sandbox'])
-    context=browser.new_context(viewport={'width':1280,'height':900},accept_downloads=True)
+    context=browser.new_context(locale='zh-CN',viewport={'width':1280,'height':900},accept_downloads=True)
     page=context.new_page()
     errors=[]; requests=[]
     page.on('pageerror',lambda error: errors.append(str(error)))
@@ -60,6 +60,7 @@ with sync_playwright() as p:
     assert page.locator('#copy-wechat').evaluate("(el)=>getComputedStyle(el).transitionDuration")=='0s'
     assert page.locator('link[rel=canonical]').get_attribute('href')=='https://aipmandy.github.io/FreeGEO/'
     assert json.loads(page.locator('script[type="application/ld+json"]').text_content())['@type']=='WebApplication'
+    assert page.locator('a[href="https://x.com/AIPMAndy"]').is_visible()
     assert page.locator('a[href="https://www.a6no1.cn/"]').count()>=1
     assert page.locator('a[href="https://metaver.vip/services"]').count()==1
     page.goto(base+'/docs/research.html');assert page.locator('h1').count()==1;assert page.locator('table').count()>=8
