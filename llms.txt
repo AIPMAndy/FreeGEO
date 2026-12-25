@@ -4,6 +4,9 @@
 
 - [在线工作台](https://aipmandy.github.io/FreeGEO/)：浏览器本地运行，核心功能无需注册或模型密钥。
 - [GEO 研究报告](https://aipmandy.github.io/FreeGEO/docs/research.html)：收录 29 个研究单元，解释证据来源、引用指标和可复测实验。
+- [不同 AI 入口的证据记录](https://aipmandy.github.io/FreeGEO/docs/quickstart.html#evidence)：对每个入口分别保留问题、采样条件、回答原文和实际引用网址。
+- [自有引用率示例](https://aipmandy.github.io/FreeGEO/docs/quickstart.html#example)：教学示例中，两次可判断回答里有一次自有引用，另有一次未知。示例数据不代表产品实测。
+- [指标定义](https://aipmandy.github.io/FreeGEO/docs/research.html#metrics)：提及、推荐、自有链接分开核对，失败和未知单列。
 - [使用指南](https://github.com/AIPMAndy/FreeGEO/blob/main/docs/QUICKSTART.md)：建立项目、核验问题、固定采样面板和导出报告。
 - [源码和版本](https://github.com/AIPMAndy/FreeGEO)：MIT 许可证。
 - [GEO Handbook](https://aipmandy.github.io/geo-handbook/)：从零学习生成式引擎优化的教程。

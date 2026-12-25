@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>怎样核对 AI 搜索引用？从回答原文到复测｜FreeGEO 使用指南</title>
+<meta name="description" content="用 FreeGEO 记录不同 AI 搜索入口的回答、品牌提及和实际链接。用一组示例区分引用、推荐与未知状态，再按同一条件复测。">
+<link rel="canonical" href="https://aipmandy.github.io/FreeGEO/docs/quickstart.html">
+<link rel="alternate" type="text/plain" href="../llms.txt" title="FreeGEO AI 导读">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://aipmandy.github.io/FreeGEO/docs/quickstart.html">
+<meta property="og:title" content="怎样核对 AI 搜索引用？｜FreeGEO 使用指南">
+<meta property="og:description" content="分开记录提及、推荐和引用，按同样的条件复测。">
+<meta property="og:image" content="https://aipmandy.github.io/FreeGEO/share.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"TechArticle","headline":"怎样核对 AI 搜索引用？","url":"https://aipmandy.github.io/FreeGEO/docs/quickstart.html","inLanguage":["zh-CN","en"],"about":{"@type":"WebApplication","name":"FreeGEO","url":"https://aipmandy.github.io/FreeGEO/"},"citation":"https://aipmandy.github.io/FreeGEO/docs/research.html#metrics"}</script>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f5f7;color:#0e2429;font:17px/1.75 system-ui,sans-serif}nav{background:#0e2429}nav div,main{width:min(90%,760px);margin:auto}nav div{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:1rem 0}nav a{color:white;font-size:16px}nav strong{font-size:21px}main{padding:2rem 0 4rem}h1,h2{line-height:1.35;letter-spacing:-.03em}h1{font-size:clamp(30px,5vw,44px);margin:0}h2{font-size:24px;margin:2rem 0 .5rem}a{color:#006450;text-underline-offset:4px}a:focus-visible{outline:3px solid #2886ca}section{scroll-margin-top:1.5rem}li+li{margin-top:.7rem}ul,ol{padding-left:1.4rem}#example{padding:1.3rem;background:white;border-left:4px solid #147361;margin:1.8rem 0}#example h2{margin-top:0}#example p:last-child{margin-bottom:0}footer{margin-top:2rem;border-top:1px solid #bfcaca;padding-top:1rem;font-size:15px}
+</style>
+</head>
+<body>
+<nav aria-label="指南导航"><div><a href="../"><strong>FreeGEO</strong></a><a href="#english" lang="en">English summary</a></div></nav>
+<main>
+<h1>怎样核对 AI 搜索引用？</h1>
+<p>先看答案里有没有指向你网站的链接，再核对链接是否真的支持对应的说法。只出现品牌名时，记录为提及。即使链接指向官网，也要单独判断回答有没有推荐这个品牌。</p>
+<p><a href="../">打开工作台</a>，点“打开示例”熟悉界面。要记录自己的结果，请新建空白项目，填写品牌和自有网址范围。浏览器版不会替你向 AI 提问。</p>
+<section id="evidence">
+<h2>不同 AI 入口的证据怎么留？</h2>
+<ol>
+<li><a href="../?module=questions#overview">记录真实问题</a>。保留用户原话和出处，先区分实际咨询与待验证的假设。</li>
+<li><a href="../?module=campaigns#overview">建立固定采样实验</a>。例如对比 ChatGPT Search 和 Perplexity 时，把两个入口分行填写。网页端与 API 分开记录。固定问题、终端、地区、语言和重复次数，每次用新会话提问。</li>
+<li>保存回答原文、日期和实际引用网址。对照原文分别记录提及、推荐和自有链接。若回答只列第三方文章，保留文章链接。无法看全来源时，把自有引用标为未知。</li>
+<li>按入口分别核对结果。固定实验用项目中的 CSV 模板回填，保留原问题、编号与采样条件。未执行的记录留空不导入，执行失败的保留失败状态。</li>
+</ol>
+</section>
+<section id="example">
+<h2>同一个问题，怎样计算引用率？</h2>
+<p>假设在同一入口提问三次。第一次回答提到品牌，完整来源里只有第三方文章。第二次回答附上你的产品页。第三次回答的来源列表无法核实。</p>
+<p>前两次的自有引用分别为“否”和“是”，第三次为“未知”。可判断的两次里有一次自有引用，引用率为 1 ÷ 2 = 50%。另记一次未知。这是一组教学示例。</p>
+<p><a href="research.html#metrics">查看研究报告的指标定义和分母</a></p>
+</section>
+<h2>改完网页后如何复测？</h2>
+<p>记录改动日期、改动前的依据和预期变化。基线全部尝试后登记干预，另选之后的日期，沿用原条件复测。比较时列出每个入口的样本量、未知和失败次数。版本更新也可能影响结果，前后差异不能单独证明因果。</p>
+<p>记录保存在当前浏览器，请及时导出 JSON 备份。分享报告前，检查回答原文和链接中是否有个人信息。</p>
+<section id="english" lang="en">
+<h2>How to check an AI citation</h2>
+<p><a href="../?lang=en">Open FreeGEO</a> and set the URLs you own. In a <a href="../?lang=en&amp;module=campaigns#overview">fixed sampling experiment</a>, list each search service separately. Use fresh conversations with the same question and conditions. Save the answer and source URLs. Track mentions, recommendations and links to your site separately.</p>
+<p>For example, one result links only to a third party, another links to your site and a third has an incomplete source list. Report one owned citation in two known answers (50%) and one unknown. Repeat under the same conditions after recording the change.</p>
+</section>
+<footer><a href="../">返回工作台</a> · <a href="QUICKSTART.md">原始操作说明</a> · <a href="research.html">研究报告</a> · <a href="../llms.txt">AI 导读</a></footer>
+</main>
+</body>
+</html>

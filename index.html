@@ -87,6 +87,8 @@ window.siteUI = (() => {
   "分享链接": "Copy link",
   "已复制链接": "Link copied",
   "研究报告": "Research",
+  "如何核对一次 AI 引用？": "How to check an AI citation",
+  "AI 导读": "AI guide",
   "使用指南": "Quick start",
   "GEO　/　AI 搜索实验室": "GEO　/　AI SEARCH LAB",
   "AI 搜索引用了你吗？": "Does AI search cite you?",
@@ -541,11 +543,11 @@ window.siteUI = (() => {
 
 <header>
 <a class="brand" href="#top"><svg viewBox="0 0 40 40" width="30" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="3" cx="20" cy="20" r="17"/><ellipse fill="none" stroke="currentColor" stroke-width="2" cx="20" cy="20" rx="8" ry="17"/><path d="M3 20h34" stroke="currentColor" stroke-width="2"/><circle fill="#72edcf" cx="32" cy="8" r="6"/></svg>Free<span>GEO</span></a>
-<nav><a href="docs/research.html">研究报告</a><a href="docs/QUICKSTART.md">使用指南</a><a href="https://aipmandy.github.io/geo-handbook/">GEO Handbook</a></nav><a href="#brand-contact">联系 Andy</a><button type="button" class="language" data-language aria-label="EN · Switch to English" lang="en">EN</button></header>
+<nav><a href="docs/research.html">研究报告</a><a href="docs/quickstart.html">使用指南</a><a href="https://aipmandy.github.io/geo-handbook/">GEO Handbook</a></nav><a href="#brand-contact">联系 Andy</a><button type="button" class="language" data-language aria-label="EN · Switch to English" lang="en">EN</button></header>
 <main id="top">
 <section class="run">
 <div class="run-head"><div><span class="eyebrow">GEO　/　AI 搜索实验室</span>
-<h1>AI 搜索引用了你吗？</h1><p>记录同一组问题在改版前后的回答，核对品牌提及和真实引用。全部数据留在本机，无需 API 密钥。</p></div>
+<h1>AI 搜索引用了你吗？</h1><p>记录同一组问题在改版前后的回答，核对品牌提及和真实引用。全部数据留在本机，无需 API 密钥。</p><p><a href="docs/quickstart.html">如何核对一次 AI 引用？</a></p></div>
 <div class="actions"><button id="demo" class="secondary">打开示例</button><button id="new">新建空白项目</button></div></div>
 <div class="track" role="group" aria-label="实验路径">
 <button data-lab="questions"><span><small>01</small> 记录问题</span><b id="question-n">0</b></button>
@@ -570,11 +572,11 @@ window.siteUI = (() => {
 <button id="lab-link" data-copy-link class="secondary">复制模块链接</button>
 </div>
 <div id="panel" role="tabpanel" tabindex="-1"></div></div></section>
-<section class="foot" aria-labelledby="what-is-geo"><div><a href="docs/QUICKSTART.md">使用指南</a> · <a href="https://aipmandy.github.io/geo-handbook/">GEO Handbook</a> · <a href="https://www.a6no1.cn/">Xingjue</a>
+<section class="foot" aria-labelledby="what-is-geo"><div><a href="docs/quickstart.html">使用指南</a> · <a href="https://aipmandy.github.io/geo-handbook/">GEO Handbook</a> · <a href="https://www.a6no1.cn/">Xingjue</a>
 <h2 id="what-is-geo">GEO 是什么，怎么验证效果？</h2>
 <p>GEO（生成式引擎优化）关注用户在 AI 搜索中提问时，答案能否找到并准确引用可验证的信息。FreeGEO 是开源实验工作台，用来记录问题、回答原文和引用来源，再用同一组问题比较改动前后的结果。</p>
 <p>先用真实咨询或搜索记录确认问题，再给能回答问题的页面补充证据。复测时保持入口、地区、语言和问题一致，分别记录品牌是否出现、链接是否被引用、是否产生可归因的线索。</p>
-<p><a href="docs/research.html">读完整 GEO 研究报告</a> · <a href="https://github.com/AIPMAndy/FreeGEO">查看源码与许可证</a></p>
+<p><a href="docs/research.html">读完整 GEO 研究报告</a> · <a href="llms.txt">AI 导读</a> · <a href="https://github.com/AIPMAndy/FreeGEO">查看源码与许可证</a></p>
 </div></section>
 <section class="foot" id="brand-contact"><div><h2>真实有用，比排名更重要。</h2><p>FreeGEO 由 Andy 发起。研究、开源工具与真实业务实践相互验证。仅做白帽 GEO，不承诺搜索、引用或收入结果。</p></div><div><a href="https://x.com/AIPMAndy">X @AIPMAndy ↗</a> · <a href="https://metaver.vip/">个人官网 ↗</a><p><span>微信</span> <strong class="wechat-id">AIPMAndy</strong> <button class="secondary" id="copy-wechat" type="button">复制微信号</button></p><p id="wechat-status" role="status"></p><p><a href="https://www.a6no1.cn/">公司官网 ↗</a> · <a href="https://metaver.vip/services">服务入口 ↗</a></p><a href="https://github.com/AIPMAndy">GitHub ↗</a><p><a href="docs/research.html">研究证据与局限</a> · <a href="https://growth.a6no1.cn/#funnel">从网站访问到客户咨询</a></p></div></section></main><footer>© 2026 Andy · FreeGEO · MIT · 浏览器本地工作台</footer><script src="core.js"></script><script src="growth.js"></script><script src="workflow.js"></script><script src="projects.js"></script><script src="app.js"></script><span id="localized-ui" hidden></span>
 </body></html>
