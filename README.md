@@ -87,6 +87,18 @@ python3 api_sampler.py baseline.csv --model YOUR_MODEL --max-requests 3 --execut
 
 仅发送问题文本和采样条件，不发送整个项目或事实库。请移除私人数据。API 费用由服务商计收，调用次数与输出 token 限制不是金额上限；核对账户预算。官方资料：[Web search](https://developers.openai.com/api/docs/guides/tools-web-search)、[Responses API](https://developers.openai.com/api/reference/resources/responses/methods/create)。本版已通过模拟响应测试，尚未使用真实密钥联调。原始 JSONL 可能包含公开搜索和用户问题中的内容，应保存在本地，不提交 Git。人工复核三项语义标签后导回结果 CSV。其他平台可通过合规手工观察或已获授权的数据导入，不自动登录或绕过验证码。
 
+## GEO 内容工厂（实验功能 · 2026-12-03）
+
+新增独立离线 [内容工厂规划器](docs/CONTENT_FACTORY.md)：根据真实页面清单输出逐 URL 行动计划（冻结、改善、合并审查、新建、保留、待核验），阻断重复意图、缺乏原创证据及相似草稿；不自动删除或发布，不需要模型密钥。
+
+```sh
+node content_factory.js factory.json > factory-plan.json
+node content_factory.js factory.json --csv > plan.csv
+node content_factory.js --self-test
+```
+
+研究来源、示例输入、规则边界与后续验收见 [内容工厂使用说明](docs/CONTENT_FACTORY.md)。
+
 ## 安全、测试与发布
 
 ```sh
