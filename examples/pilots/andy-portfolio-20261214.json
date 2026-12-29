@@ -1,0 +1,1829 @@
+{
+  "version": 1,
+  "active": "freekit",
+  "projects": [
+    {
+      "id": "andy",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · AI 酋长 Andy",
+        "demo": false,
+        "questions": [
+          {
+            "id": "andy-q-zh",
+            "prompt": "AI 产品经理转型有哪些可实践的辅导方案？",
+            "target": "https://metaver.vip/",
+            "intent": "执行",
+            "audience": "AI 产品专家、创业者和职场人",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "andy-q-en",
+            "prompt": "How can I find an AI product management coach?",
+            "target": "https://metaver.vip/",
+            "intent": "执行",
+            "audience": "AI 产品专家、创业者和职场人",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [
+          {
+            "id": "andy-f1",
+            "claim": "主页默认跳转 /en；当前公开英文页面可读取，列出经历、测评和项目入口。",
+            "source": "https://metaver.vip/",
+            "evidenceType": "自有",
+            "factStatus": "已核验",
+            "checked": "2026-12-14",
+            "notes": "仅证明本次可见公开正文或已读取源码，不证明当前搜索索引、HTTP 响应头、独立资质或功能测试。"
+          }
+        ],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "AI 酋长 Andy",
+          "scope": "https://metaver.vip/",
+          "offer": "AI 产品专家咨询及实践内容",
+          "audience": "AI 产品专家、创业者和职场人",
+          "goal": "咨询"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "andy-t1",
+              "priority": "P0",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://metaver.vip/",
+              "evidence": "主页默认跳转 /en；当前公开英文页面可读取，列出经历、测评和项目入口。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "andy-t2",
+              "priority": "P0",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://metaver.vip/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "核对中英文首页 canonical、hreflang、地区重定向与个人实体资料；链接真实案例与服务页。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "andy-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://metaver.vip/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "company",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · 星觉科技",
+        "demo": false,
+        "questions": [
+          {
+            "id": "company-q-zh",
+            "prompt": "企业怎么用 AI 建立内容获客工作流？",
+            "target": "https://www.a6no1.cn/",
+            "intent": "执行",
+            "audience": "企业创始人、市场与销售负责人",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "company-q-en",
+            "prompt": "How can a company build an AI-powered lead generation workflow?",
+            "target": "https://www.a6no1.cn/",
+            "intent": "执行",
+            "audience": "企业创始人、市场与销售负责人",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [
+          {
+            "id": "company-f1",
+            "claim": "公开首页可读取，含企业获客交付、案例、职业服务和 FAQ。",
+            "source": "https://www.a6no1.cn/",
+            "evidenceType": "自有",
+            "factStatus": "已核验",
+            "checked": "2026-12-14",
+            "notes": "仅证明本次可见公开正文或已读取源码，不证明当前搜索索引、HTTP 响应头、独立资质或功能测试。"
+          }
+        ],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "星觉科技",
+          "scope": "https://www.a6no1.cn/",
+          "offer": "企业 AI 获客与职业辅导",
+          "audience": "企业创始人、市场与销售负责人",
+          "goal": "咨询"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "company-t1",
+              "priority": "P0",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://www.a6no1.cn/",
+              "evidence": "公开首页可读取，含企业获客交付、案例、职业服务和 FAQ。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "company-t2",
+              "priority": "P0",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://www.a6no1.cn/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "按企业获客、职业服务建立独立意图页；案例注明样本、时间、口径和证据；品牌信息与个人站统一。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "company-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://www.a6no1.cn/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "ipclaw",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · IPClaw",
+        "demo": false,
+        "questions": [
+          {
+            "id": "ipclaw-q-zh",
+            "prompt": "如何让 AI 使用专家的方法论？",
+            "target": "https://metaver.vip/ipclaw",
+            "intent": "执行",
+            "audience": "AI 用户、专家与团队",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "ipclaw-q-en",
+            "prompt": "How can I find expert methods or human specialists for an AI agent?",
+            "target": "https://metaver.vip/ipclaw",
+            "intent": "执行",
+            "audience": "AI 用户、专家与团队",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [
+          {
+            "id": "ipclaw-f1",
+            "claim": "公开页可读取，含真人专家、人物 Skill、安装和公开问题入口。",
+            "source": "https://metaver.vip/ipclaw",
+            "evidenceType": "自有",
+            "factStatus": "已核验",
+            "checked": "2026-12-14",
+            "notes": "仅证明本次可见公开正文或已读取源码，不证明当前搜索索引、HTTP 响应头、独立资质或功能测试。"
+          }
+        ],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "IPClaw",
+          "scope": "https://metaver.vip/ipclaw",
+          "offer": "匹配真人专家及人物 Skill",
+          "audience": "AI 用户、专家与团队",
+          "goal": "咨询"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "ipclaw-t1",
+              "priority": "P0",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://metaver.vip/ipclaw",
+              "evidence": "公开页可读取，含真人专家、人物 Skill、安装和公开问题入口。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "ipclaw-t2",
+              "priority": "P0",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://metaver.vip/ipclaw",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "公开专家与 Skill 页提供真实能力边界、来源、安装示例；明确真人与蒸馏内容区别；私有问答、账户及用户资料不得索引。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "ipclaw-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://metaver.vip/ipclaw",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "freekit",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · FreeKit",
+        "demo": false,
+        "questions": [
+          {
+            "id": "freekit-q-zh",
+            "prompt": "有哪些不用安装的免费办公网页工具？",
+            "target": "https://k.a6no1.cn/",
+            "intent": "执行",
+            "audience": "办公人士、内容创作者、开发者",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "freekit-q-en",
+            "prompt": "What free browser-based productivity tools require no installation?",
+            "target": "https://k.a6no1.cn/",
+            "intent": "执行",
+            "audience": "办公人士、内容创作者、开发者",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [
+          {
+            "id": "freekit-f1",
+            "claim": "公开首页可读取，含双语目录和教程；源码 sitemap 的六个教程 alternate 指向首页。",
+            "source": "https://k.a6no1.cn/",
+            "evidenceType": "自有",
+            "factStatus": "已核验",
+            "checked": "2026-12-14",
+            "notes": "仅证明本次可见公开正文或已读取源码，不证明当前搜索索引、HTTP 响应头、独立资质或功能测试。"
+          }
+        ],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "FreeKit",
+          "scope": "https://k.a6no1.cn/",
+          "offer": "免费网页工具目录与指南",
+          "audience": "办公人士、内容创作者、开发者",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "freekit-t1",
+              "priority": "P0",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://k.a6no1.cn/",
+              "evidence": "公开首页可读取，含双语目录和教程；源码 sitemap 的六个教程 alternate 指向首页。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "freekit-t2",
+              "priority": "P0",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://k.a6no1.cn/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "验证 PR #11 合并后每个中英文教程的 canonical、hreflang、sitemap 相符；按独立任务补真实演示与使用指南。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "freekit-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://k.a6no1.cn/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "freekit-hreflang",
+              "priority": "P0",
+              "title": "修复教程 hreflang 及 sitemap 对应关系",
+              "target": "https://k.a6no1.cn/",
+              "evidence": "6 个教程条目错误指向首页，8 个页面的映射应按主题互相对应。",
+              "action": "在已有 PR #2 的冲突处核对 PR #11，运行完整回归与发布后匿名验证。",
+              "acceptance": "8 个条目及 HTML 自引用、互链与 x-default 一致，线上 sitemap 可访问并通过回归。",
+              "created": "2026-12-14",
+              "status": "待复核",
+              "execution": "https://github.com/AIPMAndy/FreeKit/pull/11；b8add9cf23a654ce3997222cb44266190ef0938e；静态新旧映射检查及三文件读回已完成；未合并、未运行完整套件。",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "freephoto",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · FreePhoto",
+        "demo": false,
+        "questions": [
+          {
+            "id": "freephoto-q-zh",
+            "prompt": "如何在线压缩图片到 500 KB 而不上传？",
+            "target": "https://aipmandy.github.io/FreePhoto/",
+            "intent": "执行",
+            "audience": "内容创作者、网页开发者",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "freephoto-q-en",
+            "prompt": "How can I compress images to 500 KB locally in a browser?",
+            "target": "https://aipmandy.github.io/FreePhoto/",
+            "intent": "执行",
+            "audience": "内容创作者、网页开发者",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [
+          {
+            "id": "freephoto-f1",
+            "claim": "公开页可读取，含压缩、转换和隐私 FAQ；源码使用构建流程。",
+            "source": "https://aipmandy.github.io/FreePhoto/",
+            "evidenceType": "自有",
+            "factStatus": "已核验",
+            "checked": "2026-12-14",
+            "notes": "仅证明本次可见公开正文或已读取源码，不证明当前搜索索引、HTTP 响应头、独立资质或功能测试。"
+          }
+        ],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "FreePhoto",
+          "scope": "https://aipmandy.github.io/FreePhoto/",
+          "offer": "浏览器本地图片压缩、转换、改尺寸",
+          "audience": "内容创作者、网页开发者",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "freephoto-t1",
+              "priority": "P1",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://aipmandy.github.io/FreePhoto/",
+              "evidence": "公开页可读取，含压缩、转换和隐私 FAQ；源码使用构建流程。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "freephoto-t2",
+              "priority": "P1",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://aipmandy.github.io/FreePhoto/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "验证构建后的 canonical/sitemap/robots；按目标体积、WebP 转换、批量缩图制作有实测的独立指南；测试实际大小。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "freephoto-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://aipmandy.github.io/FreePhoto/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "freeredact",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · FreeRedact",
+        "demo": false,
+        "questions": [
+          {
+            "id": "freeredact-q-zh",
+            "prompt": "怎么给截图中的手机号打码，防止被恢复？",
+            "target": "https://aipmandy.github.io/FreeRedact/",
+            "intent": "执行",
+            "audience": "内容团队、办公人士",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "freeredact-q-en",
+            "prompt": "How can I permanently redact sensitive text in a screenshot locally?",
+            "target": "https://aipmandy.github.io/FreeRedact/",
+            "intent": "执行",
+            "audience": "内容团队、办公人士",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [
+          {
+            "id": "freeredact-f1",
+            "claim": "公开页可读取，含实心遮挡及扁平化 PNG 隐私说明；源码已有独立 sitemap。",
+            "source": "https://aipmandy.github.io/FreeRedact/",
+            "evidenceType": "自有",
+            "factStatus": "已核验",
+            "checked": "2026-12-14",
+            "notes": "仅证明本次可见公开正文或已读取源码，不证明当前搜索索引、HTTP 响应头、独立资质或功能测试。"
+          }
+        ],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "FreeRedact",
+          "scope": "https://aipmandy.github.io/FreeRedact/",
+          "offer": "截图实心遮挡与 PNG 导出",
+          "audience": "内容团队、办公人士",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "freeredact-t1",
+              "priority": "P1",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://aipmandy.github.io/FreeRedact/",
+              "evidence": "公开页可读取，含实心遮挡及扁平化 PNG 隐私说明；源码已有独立 sitemap。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "freeredact-t2",
+              "priority": "P1",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://aipmandy.github.io/FreeRedact/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "核对主域 sitemap index 是否需要加入 FreeRedact 的已部署 sitemap；教程用虚构数据并说明复核及遮挡局限。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "freeredact-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://aipmandy.github.io/FreeRedact/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "freecover",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · FreeCover",
+        "demo": false,
+        "questions": [
+          {
+            "id": "freecover-q-zh",
+            "prompt": "如何免费制作小红书封面？",
+            "target": "https://aipmandy.github.io/FreeCover/editor.html",
+            "intent": "执行",
+            "audience": "社交媒体创作者",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "freecover-q-en",
+            "prompt": "How can I make free social media covers in a browser?",
+            "target": "https://aipmandy.github.io/FreeCover/editor.html",
+            "intent": "执行",
+            "audience": "社交媒体创作者",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "FreeCover",
+          "scope": "https://aipmandy.github.io/FreeCover/editor.html",
+          "offer": "免费封面编辑器",
+          "audience": "社交媒体创作者",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "freecover-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://aipmandy.github.io/FreeCover/editor.html",
+              "evidence": "编辑器精确 URL 本轮未能读取；公开 /FreeCover/ 首页可读取且链接编辑器，源码含两个页面和 sitemap。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "freecover-t2",
+              "priority": "P1",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://aipmandy.github.io/FreeCover/editor.html",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "先匿名访问编辑器确认 200 与操作可用；分别定位模板首页和编辑器的搜索意图；补可核验的平台尺寸和原创模板演示。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "freecover-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://aipmandy.github.io/FreeCover/editor.html",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "readiness",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · AI 能力自测",
+        "demo": false,
+        "questions": [
+          {
+            "id": "readiness-q-zh",
+            "prompt": "怎么判断我最应该先学习哪项 AI 能力？",
+            "target": "https://metaver.vip/test/ai-readiness",
+            "intent": "执行",
+            "audience": "职场人、AI 初学者",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "readiness-q-en",
+            "prompt": "How can I assess which AI skill to learn first?",
+            "target": "https://metaver.vip/test/ai-readiness",
+            "intent": "执行",
+            "audience": "职场人、AI 初学者",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "AI 能力自测",
+          "scope": "https://metaver.vip/test/ai-readiness",
+          "offer": "AI 能力自测",
+          "audience": "职场人、AI 初学者",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "readiness-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://metaver.vip/test/ai-readiness",
+              "evidence": "精确 URL 本轮未取得公开页面；名称和用途来自提供的清单。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "readiness-t2",
+              "priority": "P1",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://metaver.vip/test/ai-readiness",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "确认匿名路由与语言版本；公开题型、评分方法和局限，不索引个人答案或结果链接。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "readiness-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://metaver.vip/test/ai-readiness",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "verification",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · AI 工作单",
+        "demo": false,
+        "questions": [
+          {
+            "id": "verification-q-zh",
+            "prompt": "怎样核查 AI 生成内容里的事实和数字？",
+            "target": "https://metaver.vip/practice/verification",
+            "intent": "执行",
+            "audience": "知识工作者、内容团队",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "verification-q-en",
+            "prompt": "How can I fact-check AI-generated claims with a checklist?",
+            "target": "https://metaver.vip/practice/verification",
+            "intent": "执行",
+            "audience": "知识工作者、内容团队",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "AI 工作单",
+          "scope": "https://metaver.vip/practice/verification",
+          "offer": "AI 说法核对清单",
+          "audience": "知识工作者、内容团队",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "verification-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://metaver.vip/practice/verification",
+              "evidence": "精确 URL 本轮未取得公开页面；用途来自提供的清单。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "verification-t2",
+              "priority": "P1",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://metaver.vip/practice/verification",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "确认公开路由、示例与正文可抓取；提供可重复核验案例；不索引用户填写的工作单。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "verification-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://metaver.vip/practice/verification",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "astra",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · Astra Gallery",
+        "demo": false,
+        "questions": [
+          {
+            "id": "astra-q-zh",
+            "prompt": "AI 编程可以做哪些可以直接体验的网页项目？",
+            "target": "https://astra-gallery.andyaipm.chatgpt.site/",
+            "intent": "执行",
+            "audience": "AI 编程学习者",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "astra-q-en",
+            "prompt": "What are practical examples of websites built with AI coding tools?",
+            "target": "https://astra-gallery.andyaipm.chatgpt.site/",
+            "intent": "执行",
+            "audience": "AI 编程学习者",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "Astra Gallery",
+          "scope": "https://astra-gallery.andyaipm.chatgpt.site/",
+          "offer": "AI 作品案例与实操",
+          "audience": "AI 编程学习者",
+          "goal": "点击"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "astra-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://astra-gallery.andyaipm.chatgpt.site/",
+              "evidence": "精确 URL 本轮未取得公开页面；用途来自提供的清单，模型名称与案例未独立核验。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "astra-t2",
+              "priority": "P1",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://astra-gallery.andyaipm.chatgpt.site/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "核对 Sites 项目权限、匿名访问、真实作品与来源；只记录能证实的模型版本、日期和功能；补静态案例文本。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "astra-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://astra-gallery.andyaipm.chatgpt.site/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "record",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · AI 年度唱片",
+        "demo": false,
+        "questions": [
+          {
+            "id": "record-q-zh",
+            "prompt": "怎么制作自己的 AI 年度使用总结唱片？",
+            "target": "https://e.a6no1.cn/",
+            "intent": "执行",
+            "audience": "AI 用户、社交内容创作者",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "record-q-en",
+            "prompt": "How can I turn my AI year-in-review into a shareable record?",
+            "target": "https://e.a6no1.cn/",
+            "intent": "执行",
+            "audience": "AI 用户、社交内容创作者",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "AI 年度唱片",
+          "scope": "https://e.a6no1.cn/",
+          "offer": "AI 年度习惯唱片",
+          "audience": "AI 用户、社交内容创作者",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "record-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://e.a6no1.cn/",
+              "evidence": "精确 URL 本轮未取得公开页面。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "record-t2",
+              "priority": "P2",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://e.a6no1.cn/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "先验证域名、匿名访问和输入边界；公开玩法、样例和隐私说明，不索引个性化唱片链接。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "record-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://e.a6no1.cn/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "island",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · 默契岛",
+        "demo": false,
+        "questions": [
+          {
+            "id": "island-q-zh",
+            "prompt": "有哪些可以发给朋友玩的在线默契测试？",
+            "target": "https://m.a6no1.cn/",
+            "intent": "执行",
+            "audience": "朋友和社交游戏玩家",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "island-q-en",
+            "prompt": "What browser-based friendship quiz can I share with friends?",
+            "target": "https://m.a6no1.cn/",
+            "intent": "执行",
+            "audience": "朋友和社交游戏玩家",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "默契岛",
+          "scope": "https://m.a6no1.cn/",
+          "offer": "朋友默契问答",
+          "audience": "朋友和社交游戏玩家",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "island-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://m.a6no1.cn/",
+              "evidence": "精确 URL 本轮未取得公开页面。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "island-t2",
+              "priority": "P2",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://m.a6no1.cn/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "先验证匿名玩法；公开通用玩法、题目示例、分享步骤；不索引房间和私人回答。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "island-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://m.a6no1.cn/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "snow",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · 雪夜邮局",
+        "demo": false,
+        "questions": [
+          {
+            "id": "snow-q-zh",
+            "prompt": "如何给朋友发送到约定时间再打开的圣诞信？",
+            "target": "https://x.a6no1.cn/",
+            "intent": "执行",
+            "audience": "节日社交用户",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "snow-q-en",
+            "prompt": "How can I send a Christmas letter that opens on a chosen date?",
+            "target": "https://x.a6no1.cn/",
+            "intent": "执行",
+            "audience": "节日社交用户",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "雪夜邮局",
+          "scope": "https://x.a6no1.cn/",
+          "offer": "定时开启的圣诞信件",
+          "audience": "节日社交用户",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "snow-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://x.a6no1.cn/",
+              "evidence": "精确 URL 本轮未取得公开页面。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "snow-t2",
+              "priority": "P1",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://x.a6no1.cn/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "优先确认节日页面可匿名访问，明确时区、开信规则与隐私；个人信件、访问令牌和结果页不得进入 sitemap。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "snow-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://x.a6no1.cn/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "sunset",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · 落日频率",
+        "demo": false,
+        "questions": [
+          {
+            "id": "sunset-q-zh",
+            "prompt": "有没有可以在线玩的治愈系沿海驾驶小游戏？",
+            "target": "https://g.a6no1.cn/",
+            "intent": "执行",
+            "audience": "休闲网页游戏玩家",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "sunset-q-en",
+            "prompt": "Where can I play a relaxing coastal driving browser game?",
+            "target": "https://g.a6no1.cn/",
+            "intent": "执行",
+            "audience": "休闲网页游戏玩家",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "落日频率",
+          "scope": "https://g.a6no1.cn/",
+          "offer": "沿海开车与电台磁带小游戏",
+          "audience": "休闲网页游戏玩家",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "sunset-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://g.a6no1.cn/",
+              "evidence": "精确 URL 本轮未取得公开页面。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "sunset-t2",
+              "priority": "P2",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://g.a6no1.cn/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "验证游戏加载、移动端和操作说明；建立可索引的玩法、截图、控制方式和试玩入口，不索引存档。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "sunset-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://g.a6no1.cn/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "penguin",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · 企鹅碰碰岛",
+        "demo": false,
+        "questions": [
+          {
+            "id": "penguin-q-zh",
+            "prompt": "有什么企鹅冰上对战小游戏可以在线玩？",
+            "target": "https://ice.a6no1.cn/",
+            "intent": "执行",
+            "audience": "休闲网页游戏玩家",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "penguin-q-en",
+            "prompt": "Where can I play an ice arena penguin bumping browser game?",
+            "target": "https://ice.a6no1.cn/",
+            "intent": "执行",
+            "audience": "休闲网页游戏玩家",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "企鹅碰碰岛",
+          "scope": "https://ice.a6no1.cn/",
+          "offer": "冰上碰撞小游戏",
+          "audience": "休闲网页游戏玩家",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "penguin-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://ice.a6no1.cn/",
+              "evidence": "精确 URL 本轮未取得公开页面；未证实与 GitHub /ice/ 的部署映射。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "penguin-t2",
+              "priority": "P2",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://ice.a6no1.cn/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "验证实际部署、玩法及单机/多人能力，按真实模式提供描述、操作和截图；不索引房间。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "penguin-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://ice.a6no1.cn/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "maker",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · 星觉造物岛",
+        "demo": false,
+        "questions": [
+          {
+            "id": "maker-q-zh",
+            "prompt": "有没有可以在网页上搭生产线的自动化建造小游戏？",
+            "target": "https://i.a6no1.cn/",
+            "intent": "执行",
+            "audience": "建造和自动化游戏玩家",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "maker-q-en",
+            "prompt": "What browser game lets me build a production line on floating islands?",
+            "target": "https://i.a6no1.cn/",
+            "intent": "执行",
+            "audience": "建造和自动化游戏玩家",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "星觉造物岛",
+          "scope": "https://i.a6no1.cn/",
+          "offer": "浮岛生产线与蓝图分享",
+          "audience": "建造和自动化游戏玩家",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "maker-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://i.a6no1.cn/",
+              "evidence": "精确 URL 本轮未取得公开页面。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "maker-t2",
+              "priority": "P2",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://i.a6no1.cn/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "验证玩法、蓝图分享及移动端；提供真实示例与操作指南，个人蓝图默认不进入索引。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "maker-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://i.a6no1.cn/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "farm",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · 保国农家小院",
+        "demo": false,
+        "questions": [
+          {
+            "id": "farm-q-zh",
+            "prompt": "有什么不用下载的网页钓鱼小游戏？",
+            "target": "https://play.andyaipm.chatgpt.site/f/",
+            "intent": "执行",
+            "audience": "休闲网页游戏玩家",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "farm-q-en",
+            "prompt": "What relaxing fishing browser game can I play without downloading?",
+            "target": "https://play.andyaipm.chatgpt.site/f/",
+            "intent": "执行",
+            "audience": "休闲网页游戏玩家",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "保国农家小院",
+          "scope": "https://play.andyaipm.chatgpt.site/f/",
+          "offer": "农家钓鱼小游戏",
+          "audience": "休闲网页游戏玩家",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "farm-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://play.andyaipm.chatgpt.site/f/",
+              "evidence": "精确 URL 本轮未取得公开页面。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "farm-t2",
+              "priority": "P2",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://play.andyaipm.chatgpt.site/f/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "验证 Sites 的公开路由、玩法和设备支持；只索引独立游戏页，不索引用户进度。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "farm-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://play.andyaipm.chatgpt.site/f/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "rest",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · 休息一下",
+        "demo": false,
+        "questions": [
+          {
+            "id": "rest-q-zh",
+            "prompt": "有哪些适合短暂休息的网页小游戏？",
+            "target": "https://play.andyaipm.chatgpt.site/r/",
+            "intent": "执行",
+            "audience": "休闲网页游戏玩家",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "rest-q-en",
+            "prompt": "What short cozy browser games can I play during a break?",
+            "target": "https://play.andyaipm.chatgpt.site/r/",
+            "intent": "执行",
+            "audience": "休闲网页游戏玩家",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "休息一下",
+          "scope": "https://play.andyaipm.chatgpt.site/r/",
+          "offer": "树屋休闲小游戏",
+          "audience": "休闲网页游戏玩家",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "rest-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://play.andyaipm.chatgpt.site/r/",
+              "evidence": "精确 URL 本轮未取得公开页面。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "rest-t2",
+              "priority": "P2",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://play.andyaipm.chatgpt.site/r/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "核验真实小游戏种类及玩法；建立独立描述和操作指引，不承诺未经测试的设备兼容。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "rest-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://play.andyaipm.chatgpt.site/r/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    },
+    {
+      "id": "night",
+      "data": {
+        "version": 1,
+        "name": "星觉矩阵 · 安迪夜市",
+        "demo": false,
+        "questions": [
+          {
+            "id": "night-q-zh",
+            "prompt": "有没有在线套圈和弹珠夜市小游戏？",
+            "target": "https://play.andyaipm.chatgpt.site/n/",
+            "intent": "执行",
+            "audience": "休闲网页游戏玩家",
+            "stage": "假设",
+            "evidence": "基于用户提供的公开产品用途拟定，未核验实际搜索需求。"
+          },
+          {
+            "id": "night-q-en",
+            "prompt": "Where can I play a night-market ring toss or marble browser game?",
+            "target": "https://play.andyaipm.chatgpt.site/n/",
+            "intent": "执行",
+            "audience": "休闲网页游戏玩家",
+            "stage": "假设",
+            "evidence": "英文出海需求假设；不得据此宣称存在搜索量或产品已有英文支持。"
+          }
+        ],
+        "facts": [],
+        "observations": [],
+        "experiments": [],
+        "events": [],
+        "profile": {
+          "brand": "安迪夜市",
+          "scope": "https://play.andyaipm.chatgpt.site/n/",
+          "offer": "夜市套圈和弹珠小游戏",
+          "audience": "休闲网页游戏玩家",
+          "goal": "工具使用"
+        },
+        "workflow": {
+          "version": 1,
+          "panels": [],
+          "tasks": [
+            {
+              "id": "night-t1",
+              "priority": "待核验",
+              "title": "匿名访问及技术 SEO 基线",
+              "target": "https://play.andyaipm.chatgpt.site/n/",
+              "evidence": "精确 URL 本轮未取得公开页面。",
+              "action": "确认最终 URL、实际 HTTP 状态、响应头 X-Robots-Tag、host 根 robots.txt、canonical、sitemap、渲染与可访问正文。明确源码和发布通道。",
+              "acceptance": "留存真实 GET、最终 URL、响应头、源码/DOM证据；如无法抓取，标为阻塞而不是站点下线。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "night-t2",
+              "priority": "P2",
+              "title": "需求承接及 GEO 内容质量",
+              "target": "https://play.andyaipm.chatgpt.site/n/",
+              "evidence": "以下关键词为待验证问题，不是实际搜索量或已确认需求。",
+              "action": "核验每项小游戏是否真实可玩、匿名路由与加载；公开游戏说明及截图，不索引用户分数或存档。",
+              "acceptance": "在公开正文中核对每项真实能力、限制、来源和操作步骤；移动端完成关键任务；不造评价、销量或案例，不索引私有内容。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            },
+            {
+              "id": "night-t3",
+              "priority": "P1",
+              "title": "真实搜索与 AI 引用基线",
+              "target": "https://play.andyaipm.chatgpt.site/n/",
+              "evidence": "未获取 Search Console、Bing 或任何真实 AI 答案及商业数据。",
+              "action": "核验真实用户问题后锁定同语言、地区、入口和重复次数的固定面板，采集基线，再记录最小干预并同条件复测。",
+              "acceptance": "保存原始答案、链接和时间；失败样本单列；搜索曝光、有效引用及目标事件单独统计，不以未采样为 0。",
+              "created": "2026-12-14",
+              "status": "待执行",
+              "execution": "",
+              "verification": "",
+              "verifiedBy": "",
+              "verifiedDate": ""
+            }
+          ],
+          "audits": [],
+          "competitors": []
+        }
+      }
+    }
+  ]
+}
