@@ -4,7 +4,7 @@
 
 MIT · 浏览器本地优先 · 核心免费 · 无需注册或模型密钥 · 可选付费官方 API
 
-[在线使用](https://aipmandy.github.io/FreeGEO/) · [快速上手](docs/QUICKSTART.md) · [深度研究](docs/RESEARCH.md) · [研究网页版](https://aipmandy.github.io/FreeGEO/docs/research.html) · [研究页源码](docs/research.html) · [v0.3 对抗式验收](docs/RELEASE_V03.md) · [真实业务试点](examples/pilots/README.md) · [GEO Handbook](https://github.com/AIPMAndy/geo-handbook) · [AI 酋长 Andy](https://metaver.vip/) · 微信 `AIPMAndy`
+[在线使用](https://aipmandy.github.io/FreeGEO/) · [快速上手](docs/QUICKSTART.md) · [深度研究](docs/RESEARCH.md) · [研究网页版](https://aipmandy.github.io/FreeGEO/docs/research.html) · [研究页源码](docs/research.html) · [v0.3 对抗式验收](docs/RELEASE_V03.md) · [真实业务试点](examples/pilots/README.md) · [GEO Handbook](https://github.com/AIPMAndy/geo-handbook) · [AI酋长Andy](https://metaver.vip/) · 微信 `AIPMAndy`
 
 <!-- andy-geo:start -->
 ## 一句话简介
@@ -104,4 +104,8 @@ python tests/browser_smoke.py
 
 原始 X 帖仍无法完整取得；研究报告使用公开大会的 29 个结构化单元作为补充，不等于原帖逐一核验。保留来源和局限，不复制未授权课件。
 
-**AI 酋长 Andy · 星觉科技** — [官网](https://metaver.vip/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy)
+**AI酋长Andy · 星觉科技** — [官网](https://metaver.vip/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy)
+
+---
+
+微信：`AIPMAndy` · 公司官网：[www.a6no1.cn](https://www.a6no1.cn/) · 个人官网：[metaver.vip](https://metaver.vip/)
