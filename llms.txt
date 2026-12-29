@@ -1,5 +1,14 @@
 # FreeGEO
 
+## Reproduce one task / 复核一个示例
+
+[English](https://aipmandy.github.io/FreeGEO/en/) · [中文](https://aipmandy.github.io/FreeGEO/) · [agent.json](https://aipmandy.github.io/FreeGEO/agent.json)
+
+- [Can checking HTML prove indexing or AI citations?](https://aipmandy.github.io/FreeGEO/en/?module=audit#overview) No. FreeGEO flags noindex as P0 in the sample. A local HTML check only inspects the supplied markup. Indexing and citations require separate evidence. Open the audit and choose Run sample with an empty input. There are three checks to review, including a missing description and a short body.
+- [本地 HTML 检查能证明页面被收录或被 AI 引用吗？](https://aipmandy.github.io/FreeGEO/?module=audit#overview) 不能。FreeGEO 的示例会把 noindex 列为 P0。它只能读到所给源码里的标记，真实收录和引用需要另外核查。 打开页面检查，在空白输入框旁点「用示例试一次」。示例缺少描述且正文很短，共有三项需复核。
+- [Local audit rules](https://aipmandy.github.io/FreeGEO/app.js) · Check HTTP responses and indexing reports separately. Verify a citation against the recorded answer and its source URL.
+- Read-only example. No login or remote API required. Read the static example without JavaScript, or use a fresh browser for the interactive steps. The tool may remember settings locally.
+
 > 免费开源的 AI 搜索研究和验证工作台。记录真实问题、AI 回答、引用来源、改动和复测结果。
 
 - [在线工作台](https://aipmandy.github.io/FreeGEO/)：浏览器本地运行，核心功能无需注册或模型密钥。

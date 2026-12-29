@@ -6,6 +6,14 @@ MIT · 浏览器本地优先 · 核心免费 · 无需注册或模型密钥 · �
 
 [在线使用](https://aipmandy.github.io/FreeGEO/) · [快速上手](docs/QUICKSTART.md) · [深度研究](docs/RESEARCH.md) · [研究网页版](https://aipmandy.github.io/FreeGEO/docs/research.html) · [研究页源码](docs/research.html) · [v0.3 对抗式验收](docs/RELEASE_V03.md) · [真实业务试点](examples/pilots/README.md) · [GEO Handbook](https://github.com/AIPMAndy/geo-handbook) · [AI酋长Andy](https://metaver.vip/) · 微信 `AIPMAndy`
 
+## 可复核示例 · Reproducible example
+
+[English](https://aipmandy.github.io/FreeGEO/en/) · [中文](https://aipmandy.github.io/FreeGEO/) · [Agent JSON](agent.json) · [AI 导读](llms.txt)
+
+本地 HTML 检查能证明页面被收录或被 AI 引用吗？ 不能。FreeGEO 的示例会把 noindex 列为 P0。它只能读到所给源码里的标记，真实收录和引用需要另外核查。
+
+Can checking HTML prove indexing or AI citations? No. FreeGEO flags noindex as P0 in the sample. A local HTML check only inspects the supplied markup. Indexing and citations require separate evidence. [Try the example](https://aipmandy.github.io/FreeGEO/en/?module=audit#overview).
+
 <!-- andy-geo:start -->
 ## 一句话简介
 

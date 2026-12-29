@@ -1,10 +1,12 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"FreeGEO","url":"https://aipmandy.github.io/FreeGEO/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["zh-CN","en"],"author":{"@type":"Person","name":"Andy","url":"https://metaver.vip/"},"publisher":{"@type":"Organization","name":"星觉科技","url":"https://www.a6no1.cn/"}}</script><link rel="stylesheet" href="style.css"><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/FreeGEO/llms.txt" title="llms.txt">
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><script type="application/ld+json" id="page-facts">{"@context":"https://schema.org","@type":"WebApplication","name":"FreeGEO","url":"https://aipmandy.github.io/FreeGEO/","applicationCategory":"BusinessApplication","operatingSystem":"Web","inLanguage":["zh-CN","en"],"author":{"@type":"Person","name":"Andy","url":"https://metaver.vip/"},"publisher":{"@type":"Organization","name":"星觉科技","url":"https://www.a6no1.cn/"},"mainEntityOfPage":{"@type":"WebPage","isPartOf":{"@type":"WebSite","name":"FreeGEO","url":"https://aipmandy.github.io/FreeGEO/"},"@id":"https://aipmandy.github.io/FreeGEO/#page","url":"https://aipmandy.github.io/FreeGEO/","name":"FreeGEO · AI 搜索引用与页面诊断","description":"记录真实问题、答案与链接，检查页面，比较改版前后的引用，导出执行计划和实验记录。","inLanguage":"zh-CN","hasPart":{"@type":"Question","@id":"https://aipmandy.github.io/FreeGEO/#field-note","name":"本地 HTML 检查能证明页面被收录或被 AI 引用吗？","inLanguage":"zh-CN","acceptedAnswer":{"@type":"Answer","text":"不能。FreeGEO 的示例会把 noindex 列为 P0。它只能读到所给源码里的标记，真实收录和引用需要另外核查。","citation":["https://aipmandy.github.io/FreeGEO/app.js","https://aipmandy.github.io/FreeGEO/docs/quickstart.html#evidence"]}}}}</script><link rel="stylesheet" href="style.css"><link rel="alternate" type="text/plain" href="https://aipmandy.github.io/FreeGEO/llms.txt" title="llms.txt">
 <title>FreeGEO · AI 搜索引用与页面诊断</title>
 <meta name="description" content="记录真实问题、答案与链接，检查页面，比较改版前后的引用，导出执行计划和实验记录。">
 <meta name="theme-color" content="#0e2429">
+<link rel="describedby" type="application/json" href="agent.json" title="Agent task example">
+<link rel="sitemap" type="application/xml" href="sitemap.xml">
 <link rel="canonical" href="https://aipmandy.github.io/FreeGEO/">
-<link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeGEO/?lang=zh">
-<link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeGEO/?lang=en">
+<link rel="alternate" hreflang="zh-CN" href="https://aipmandy.github.io/FreeGEO/">
+<link rel="alternate" hreflang="en" href="https://aipmandy.github.io/FreeGEO/en/">
 <link rel="alternate" hreflang="x-default" href="https://aipmandy.github.io/FreeGEO/">
 <meta property="og:title" content="FreeGEO · AI 搜索引用与页面诊断">
 <meta property="og:description" content="记录真实问题、答案与链接，检查页面，比较改版前后的引用，导出执行计划和实验记录。">
@@ -429,7 +431,22 @@ window.siteUI = (() => {
   "已添加竞品范围": "Competitor added",
   "已移除竞品范围": "Competitor removed",
   "已创建任务": "Task created",
-  "已更新任务证据": "Task evidence updated"
+  "已更新任务证据": "Task evidence updated",
+  "任务示例 JSON": "Task example (JSON)",
+  "复算步骤与限制": "Steps and limits",
+  "引用证据": "Citation evidence",
+  "政策卡 F01": "Policy F01",
+  "演示参数": "Demo inputs",
+  "世界银行": "World Bank",
+  "查看免脚本示例": "Read the example without JavaScript",
+  "交互工具需要 JavaScript。": "The interactive tools require JavaScript.",
+  "本地 HTML 检查能证明页面被收录或被 AI 引用吗？": "Can checking HTML prove indexing or AI citations?",
+  "不能。FreeGEO 的示例会把 noindex 列为 P0。它只能读到所给源码里的标记，真实收录和引用需要另外核查。": "No. FreeGEO flags noindex as P0 in the sample. A local HTML check only inspects the supplied markup. Indexing and citations require separate evidence.",
+  "打开页面检查，在空白输入框旁点「用示例试一次」。示例缺少描述且正文很短，共有三项需复核。": "Open the audit and choose Run sample with an empty input. There are three checks to review, including a missing description and a short body.",
+  "另查 HTTP 响应和站长平台记录。只有保留实际回答及引用网址，才能核对引用。": "Check HTTP responses and indexing reports separately. Verify a citation against the recorded answer and its source URL.",
+  "打开页面检查": "Open the audit",
+  "本地诊断规则": "Local audit rules",
+  "输入为空、已有内容或超过 2,000,000 个字符。 保留已有内容。在空白工作区运行示例，或仅检查有权使用的精简 HTML。": "The input is empty, already filled, or over 2,000,000 characters. Keep existing work. Run the sample in a blank workspace or inspect a shorter authorized excerpt."
 };
   const key = site + '.language';
   const choice = new URLSearchParams(location.search).get('lang');
@@ -475,6 +492,21 @@ window.siteUI = (() => {
   function metadata(){
     document.documentElement.lang = pick('zh-CN','en');
     document.title = pick(...titles);
+    const canonical=document.querySelector('link[rel=canonical]');
+    canonical.href=document.querySelector('link[hreflang="'+document.documentElement.lang+'"]').href;
+    document.querySelector('meta[property="og:url"]').content=canonical.href;
+    const facts=document.getElementById('page-facts');
+    const graph=JSON.parse(facts.textContent);
+    const record=graph.mainEntityOfPage || graph['@graph'].find(n=>n.hasPart?.['@type']==='Question');
+    if(graph['@type']==='WebApplication' && graph.description)graph.description=pick(...descriptions);
+    const locale=document.documentElement.lang;
+    if(record && record.inLanguage!==locale){
+      Object.assign(record,{inLanguage:locale,url:canonical.href,'@id':canonical.href+'#page',name:document.title,description:pick(...descriptions)});
+      const question=record.hasPart;
+      Object.assign(question,{inLanguage:locale,'@id':canonical.href+'#field-note',name:pick(...["本地 HTML 检查能证明页面被收录或被 AI 引用吗？","Can checking HTML prove indexing or AI citations?"])});
+      question.acceptedAnswer.text=pick(...["不能。FreeGEO 的示例会把 noindex 列为 P0。它只能读到所给源码里的标记，真实收录和引用需要另外核查。","No. FreeGEO flags noindex as P0 in the sample. A local HTML check only inspects the supplied markup. Indexing and citations require separate evidence."]);
+      facts.textContent=JSON.stringify(graph);
+    }
     for (const el of document.querySelectorAll('meta[name=description],meta[property="og:description"],meta[name="twitter:description"]')) el.content=pick(...descriptions);
     for (const el of document.querySelectorAll('meta[property="og:title"],meta[name="twitter:title"]')) el.content=document.title;
     document.querySelector('meta[property="og:locale"]').content=pick('zh_CN','en_US');
@@ -486,9 +518,21 @@ window.siteUI = (() => {
       b.lang=pick('en','zh-CN');
       b.setAttribute('aria-label',pick('EN · Switch to English','中文 · 切换为中文'));
     }
+    const other=document.querySelector('#field-note .note-language');
+    if(other) {
+      other.textContent=pick('English','中文');
+      other.lang=other.hreflang=pick('en','zh-CN');
+      other.setAttribute('href',pick(document.documentElement.dataset.entry==='en'?'./':'en/',document.documentElement.dataset.entry==='en'?'../?lang=zh':'./?lang=zh'));
+    }
     localize(document.body);
   }
   async function copyLink(button,link){
+    link=new URL(String(link),location.href);
+    if(link.protocol==='file:'){
+      const publicLink=new URL(document.querySelector('link[rel=canonical]').href);
+      publicLink.search=link.search;publicLink.hash=link.hash;link=publicLink;
+    }
+    link.searchParams.set('via','share');
     let s=button.nextElementSibling;
     if (!s?.matches('.share-feedback')) {
       s=document.createElement('span'); s.className='share-feedback'; s.role='status'; button.after(s);
@@ -496,6 +540,7 @@ window.siteUI = (() => {
     s.replaceChildren();
     try {
       await navigator.clipboard.writeText(String(link));
+      resultPath.mark('link_copied');
       s.textContent=pick('已复制链接','Link copied');
       setTimeout(()=>{if(!s.children.length)s.replaceChildren()},2500);
     } catch {
@@ -537,13 +582,160 @@ window.siteUI = (() => {
 <link rel="preload" as="script" href="projects.js">
 <link rel="preload" as="script" href="app.js">
 <link rel="expect" href="#localized-ui" blocking="render">
+<style>
+button[data-ask]{min-height:44px;color:inherit;background:transparent;border:0;text-align:start;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;font-size:14px;font-weight:650;padding:6px 0;letter-spacing:normal;line-height:1.5;white-space:normal;cursor:pointer}
+#help-brief{box-sizing:border-box;position:fixed;inset:0;width:min(480px,calc(100vw - 24px));height:fit-content;max-height:calc(100vh - 32px);max-height:calc(100dvh - 32px);margin:auto;padding:20px 24px 16px;background:#fff;color:#192635;color-scheme:light;font:400 15px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:normal;overflow:auto;overscroll-behavior:contain;border:0;border-radius:16px;text-align:left;box-shadow:0 18px 60px #0003;z-index:999}
+#help-brief::backdrop{background:#091624a6}
+#help-brief [hidden]{display:none!important}
+#help-brief form,#help-brief section{display:block;border:0;padding:0;margin:0;background:none;max-width:100%}
+#help-brief h2{font-family:inherit;font-size:23px;font-weight:700;line-height:1.28;letter-spacing:-.02em;color:inherit;margin:8px 0}
+#help-brief p{font-size:14px;line-height:1.55;color:#46586a;margin:8px 0 12px}
+#help-brief .brief-head,#help-brief .brief-contact{display:flex;align-items:center;justify-content:space-between;gap:0 12px;font-size:14px;font-weight:600;flex-wrap:wrap}
+#help-brief .brief-contact{border-top:1px solid #d8e1e7;padding-top:8px;margin-top:16px}
+#help-brief label{font:inherit;color:inherit;display:block;margin:12px 0 6px;font-weight:650}
+#help-brief select,#help-brief textarea{box-sizing:border-box;display:block;margin:0 0 8px;width:100%;height:auto;min-height:44px;font:inherit;font-size:16px;background:#f6f8fa;color:#192635;border:1px solid #798da0;border-radius:8px;padding:10px;resize:vertical}
+#help-brief textarea::placeholder{color:#53667a}
+#help-brief button,#help-brief a{display:inline-flex;width:auto;align-items:center;justify-content:center;background:transparent;font:inherit;text-decoration:underline;text-underline-offset:3px;min-height:44px;color:#006658;padding:4px 0;border:none;font-weight:650;cursor:pointer}
+#help-brief button.brief-primary{font:inherit;background:#006658;color:white;text-decoration:none;padding:10px 16px;border-radius:8px;margin-right:10px;font-weight:650}
+#help-brief :focus-visible,button[data-ask]:focus-visible{outline:3px solid #3988eb;outline-offset:2px}
+#help-brief #brief-error{color:#991733}
+#help-brief #draft-feedback{font-weight:650;color:#006658}
+#help-brief [aria-invalid=true]{border:2px solid #991733}
+#help-brief p:empty{margin:0}
+#help-brief .brief-contact strong{user-select:all}
+@media(max-width:460px){#help-brief{padding:12px 16px}}
+@media print{button[data-ask],#help-brief{display:none!important}}
+
+#panel .sample-audit{margin-inline-start:8px;min-height:44px}
+#panel .sample-audit[hidden]{display:none}
+#check-summary{margin:16px 0;padding:16px;background:var(--soft);border-inline-start:4px solid var(--blue);border-radius:0 10px 10px 0;color:var(--text);line-height:1.55}
+#check-summary strong{font:700 16px/1.4 ui-monospace,monospace;color:var(--blue)}
+#check-summary p{font-size:16px;margin:8px 0}
+#check-summary button{display:inline-flex;align-items:center;min-height:44px;margin:4px 12px 0 0;max-width:100%;white-space:normal;text-align:start}
+#check-summary button[data-ask]{background:transparent;color:var(--blue);padding-inline:0;border:0}
+#check-summary .share-feedback{display:block;overflow-wrap:anywhere}
+#check-summary .share-feedback:empty{display:none}
+@media(max-width:420px){#panel .sample-audit{margin-inline-start:0;margin-inline-end:6px}#panel button:has(+.sample-audit){margin-inline-end:8px}}
+#lab-link + .share-feedback{display:block;line-height:1.6;font-size:14px}
+@media(max-width:640px){
+ #check-summary + .scroll table{table-layout:fixed;min-width:0;width:100%}
+ #check-summary + .scroll :is(th,td){min-width:0;padding:10px 4px;line-height:1.45;font-size:14px;word-break:normal;overflow-wrap:anywhere}
+ #check-summary + .scroll th:last-child{width:41%}
+}
+</style>
+<script>
+// Optional follow-up for the standalone web edition. No network submission or payment.
+(() => {
+  const product = "FreeGEO";
+  const [headline, scope, example] = [["讨论企业内容获客", "Plan a content review"], ["向 Andy 咨询客户问题、内容证据和下一轮验证。不承诺搜索排名或引用。", "Discuss customer questions, evidence and follow-up checks with Andy. No ranking or citation guarantees."], ["例如，企业采购经常问部署方式，网站没有清楚答案。", "Buyers ask about deployment but our site gives no clear answer."]];
+  const T = pair => siteUI.pick(...pair);
+  const incoming = new URL(location.href).searchParams;
+  const source = incoming.get('via') === 'share' ? 'share' :
+    incoming.has('utm_source') ? 'campaign' : document.referrer ? 'referral' : 'direct';
+  // No identifiers, query strings or user input. Count the first event of each kind per visit.
+  const seen = new Set();
+  function mark(event) {
+    if (seen.has(event)) return;
+    seen.add(event);
+    const key = product + '.journey.v1';
+    try {
+      const counts = JSON.parse(sessionStorage.getItem(key) || '{}');
+      const bucket = counts[source] || {};
+      bucket[event] = (Number(bucket[event]) || 0) + 1;
+      counts[source] = bucket;
+      sessionStorage.setItem(key,JSON.stringify(counts));
+    } catch { /* Optional, including when storage is unavailable. */ }
+    window.dispatchEvent?.(new CustomEvent('journey',{detail:{product,source,event}}));
+  }
+  mark('open');
+  function openBrief() {
+    if (document.querySelector('#help-brief')) return;
+    mark('brief_open');
+    const dialog = document.createElement('dialog');
+    dialog.id = 'help-brief';
+    dialog.setAttribute('aria-labelledby','brief-title');
+    const tr = siteUI.pick;
+    dialog.innerHTML = `<div class="brief-head"><span>${product} · Andy</span>
+    <button type="button" id="brief-close">${tr('关闭','Close')}</button></div>
+    <h2 id="brief-title">${T(headline)}</h2>
+    <p>${T(scope)} ${tr('范围与费用由双方确认。','Agree on scope and fees with Andy.')}</p>
+    <form id="draft-form" novalidate autocomplete="off">
+     <label for="draft-goal">${tr('为谁做，想解决什么问题？','Who is this for and what needs to change?')}</label>
+     <textarea id="draft-goal" maxlength="280" rows="3" required placeholder="${T(example)}" aria-describedby="brief-error privacy-note"></textarea>
+     <label for="draft-when">${tr('预计何时开始？','When would you like to start?')}</label>
+     <select id="draft-when" required aria-describedby="brief-error">
+       <option value="">${tr('选择时间','Choose a timeframe')}</option>
+       <option>${tr('一周内','Within a week')}</option><option>${tr('一个月内','Within a month')}</option><option>${tr('一个季度内','Within a quarter')}</option>
+     </select>
+     <p id="privacy-note">${tr('仅在此页起草，不会发送或保存。请勿填写敏感信息。','Local draft only. Nothing is saved or sent. Omit private details.')}</p>
+     <p id="brief-error" role="alert"></p>
+     <button type="submit" class="brief-primary">${tr('生成咨询草稿','Prepare draft')}</button>
+    </form>
+    <section id="brief-ready" hidden>
+      <label for="draft-result">${tr('咨询草稿 · 待你发送','Draft · send it yourself')}</label>
+      <textarea id="draft-result" readonly rows="5" dir="auto"></textarea>
+      <button class="brief-primary" id="draft-copy" type="button">${tr('复制草稿','Copy draft')}</button>
+      <button id="draft-edit" type="button">${tr('返回修改','Edit')}</button>
+    </section>
+    <div class="brief-contact"><span>${tr('微信','WeChat')} <strong>AIPMAndy</strong></span>
+      <button type="button" id="draft-id">${tr('复制微信号','Copy WeChat ID')}</button>
+      <a href="https://metaver.vip/services" rel="noopener noreferrer" target="_blank">${tr('查看 Andy 的服务 ↗','Andy’s services ↗')}</a></div>
+    <p role="status" id="draft-feedback"></p>`;
+    const qs = id => dialog.querySelector('#'+id);
+    const form=qs('draft-form'), ready=qs('brief-ready'), goal=qs('draft-goal'), when=qs('draft-when');
+    const output=qs('draft-result'), feedback=qs('draft-feedback'), error=qs('brief-error');
+    const clear=()=>{ [goal,when].forEach(el=>el.removeAttribute('aria-invalid')); error.textContent='';feedback.textContent=''; };
+    form.oninput=clear;
+    form.onsubmit=e=>{
+      e.preventDefault();clear();
+      const invalid=goal.value.trim().replace(/\s+/g,'').length<8 ? goal : !when.value ? when : null;
+      if(invalid){
+        error.textContent=invalid===goal?tr('请用至少 8 个字说明对象和问题。','Describe your audience and goal in at least 8 characters.'):tr('请先选择开始时间。','Choose a start time.');
+        invalid.setAttribute('aria-invalid','true');invalid.focus();return;
+      }
+      output.value=[product+' · '+T(headline),goal.value.trim(),tr('预计开始 · ','Start · ')+when.value,
+        tr('请确认能否协助、交付范围与费用。','Could you confirm availability, deliverables and fees?')].join('\n');
+      form.hidden=true;ready.hidden=false;output.focus();mark('draft_ready');
+    };
+    async function copy(el, text, done, event){
+      try {await navigator.clipboard.writeText(text);feedback.textContent=done;mark(event);}
+      catch {
+        feedback.textContent=tr('请手动选择并复制。','Select and copy manually.');
+        if (el===output) {el.focus();el.select();}
+        else {const range=document.createRange();range.selectNodeContents(el);const selection=getSelection();selection.removeAllRanges();selection.addRange(range);}
+      }
+    }
+    qs('draft-copy').onclick=()=>copy(output,output.value,tr('已复制，需自行发送给 Andy。','Draft copied. Send it to Andy yourself.'),'draft_copied');
+    qs('draft-id').onclick=()=>copy(dialog.querySelector('.brief-contact strong'),'AIPMAndy',tr('已复制微信号 AIPMAndy','WeChat ID copied · AIPMAndy'),'id_copied');
+    qs('draft-edit').onclick=()=>{clear();ready.hidden=true;form.hidden=false;goal.focus();};
+    qs('brief-close').onclick=()=>dialog.close();
+    dialog.addEventListener('close',()=>dialog.remove(),{once:true});
+    document.body.append(dialog);dialog.showModal();qs('brief-close').focus();
+  }
+  document.addEventListener('click',e=>{ if(e.target.closest('[data-ask]'))openBrief(); });
+  window.resultPath={mark};
+})();
+</script>
 <script defer src="/FreeGEO/andyweb-visit.js"></script>
+<noscript><style>button.language{display:none!important}</style></noscript>
+<style>
+#field-note{display:block;box-sizing:border-box;max-width:70ch;width:calc(100% - 32px);margin:2rem auto;padding:1.25rem 0;border:0;border-top:1px solid currentColor;border-radius:0;background:transparent;box-shadow:none;color:inherit;font:inherit;text-align:start;overflow-wrap:anywhere;scroll-margin-top:7rem}
+#field-note h2{color:inherit;font-weight:650;line-height:1.42;font-size:clamp(1.12rem,2.1vw,1.4rem);letter-spacing:-.015em;margin:0 0 .5rem}
+#field-note p,#field-note details{margin:.5rem 0;padding:0;border:0;color:inherit;font-size:.98rem;line-height:1.65;max-width:none;background:none}
+#field-note summary,#field-note a{color:inherit;cursor:pointer;line-height:1.5;min-height:44px;padding:10px 0;box-sizing:border-box;font-size:.92rem;font-weight:600;letter-spacing:0;text-underline-offset:4px}
+#field-note summary{display:list-item}#field-note summary::after{display:none}
+#field-note .note-links{display:flex;flex-wrap:wrap;gap:0 1.1rem}#field-note a{display:inline-block;text-decoration:underline}
+#field-note :focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#app #field-note{width:100%;font-size:.91rem;margin:1.25rem 0 0}
+#app #field-note h2{font-size:1.03rem}#app #field-note p{font-size:.9rem}
+</style>
 </head><body>
 <a class="jump-main" href="#top">跳到主要内容</a>
 
 <header>
 <a class="brand" href="#top"><svg viewBox="0 0 40 40" width="30" aria-hidden="true"><circle fill="none" stroke="currentColor" stroke-width="3" cx="20" cy="20" r="17"/><ellipse fill="none" stroke="currentColor" stroke-width="2" cx="20" cy="20" rx="8" ry="17"/><path d="M3 20h34" stroke="currentColor" stroke-width="2"/><circle fill="#72edcf" cx="32" cy="8" r="6"/></svg>Free<span>GEO</span></a>
 <nav><a href="docs/research.html">研究报告</a><a href="docs/quickstart.html">使用指南</a><a href="https://aipmandy.github.io/geo-handbook/">GEO Handbook</a></nav><a href="#brand-contact">联系 Andy</a><button type="button" class="language" data-language aria-label="EN · Switch to English" lang="en">EN</button></header>
+<noscript><p style="max-width:68ch;margin:1rem auto;padding:0 16px">交互工具需要 JavaScript。 <a style="color:inherit;text-decoration:underline" href="#field-note">查看免脚本示例</a> · <a style="color:inherit;text-decoration:underline" href="en/" lang="en" hreflang="en" translate="no">English</a></p></noscript>
 <main id="top">
 <section class="run">
 <div class="run-head"><div><span class="eyebrow">GEO　/　AI 搜索实验室</span>
@@ -578,5 +770,11 @@ window.siteUI = (() => {
 <p>先用真实咨询或搜索记录确认问题，再给能回答问题的页面补充证据。复测时保持入口、地区、语言和问题一致，分别记录品牌是否出现、链接是否被引用、是否产生可归因的线索。</p>
 <p><a href="docs/research.html">读完整 GEO 研究报告</a> · <a href="llms.txt">AI 导读</a> · <a href="https://github.com/AIPMAndy/FreeGEO">查看源码与许可证</a></p>
 </div></section>
-<section class="foot" id="brand-contact"><div><h2>真实有用，比排名更重要。</h2><p>FreeGEO 由 Andy 发起。研究、开源工具与真实业务实践相互验证。仅做白帽 GEO，不承诺搜索、引用或收入结果。</p></div><div><a href="https://x.com/AIPMAndy">X @AIPMAndy ↗</a> · <a href="https://metaver.vip/">个人官网 ↗</a><p><span>微信</span> <strong class="wechat-id">AIPMAndy</strong> <button class="secondary" id="copy-wechat" type="button">复制微信号</button></p><p id="wechat-status" role="status"></p><p><a href="https://www.a6no1.cn/">公司官网 ↗</a> · <a href="https://metaver.vip/services">服务入口 ↗</a></p><a href="https://github.com/AIPMAndy">GitHub ↗</a><p><a href="docs/research.html">研究证据与局限</a> · <a href="https://growth.a6no1.cn/#funnel">从网站访问到客户咨询</a></p></div></section></main><footer>© 2026 Andy · FreeGEO · MIT · 浏览器本地工作台</footer><script src="core.js"></script><script src="growth.js"></script><script src="workflow.js"></script><script src="projects.js"></script><script src="app.js"></script><span id="localized-ui" hidden></span>
+<section class="foot" id="brand-contact"><div><h2>真实有用，比排名更重要。</h2><p>FreeGEO 由 Andy 发起。研究、开源工具与真实业务实践相互验证。仅做白帽 GEO，不承诺搜索、引用或收入结果。</p></div><div><a href="https://x.com/AIPMAndy">X @AIPMAndy ↗</a> · <a href="https://metaver.vip/">个人官网 ↗</a><p><span>微信</span> <strong class="wechat-id">AIPMAndy</strong> <button class="secondary" id="copy-wechat" type="button">复制微信号</button></p><p id="wechat-status" role="status"></p><p><a href="https://www.a6no1.cn/">公司官网 ↗</a> · <a href="https://metaver.vip/services">服务入口 ↗</a></p><a href="https://github.com/AIPMAndy">GitHub ↗</a><p><a href="docs/research.html">研究证据与局限</a> · <a href="https://growth.a6no1.cn/#funnel">从网站访问到客户咨询</a></p></div></section><article id="field-note" aria-labelledby="field-question">
+<h2 id="field-question">本地 HTML 检查能证明页面被收录或被 AI 引用吗？</h2>
+<p>不能。FreeGEO 的示例会把 noindex 列为 P0。它只能读到所给源码里的标记，真实收录和引用需要另外核查。</p>
+<details><summary>复算步骤与限制</summary><p>打开页面检查，在空白输入框旁点「用示例试一次」。示例缺少描述且正文很短，共有三项需复核。</p><p>输入为空、已有内容或超过 2,000,000 个字符。 保留已有内容。在空白工作区运行示例，或仅检查有权使用的精简 HTML。</p><p>另查 HTTP 响应和站长平台记录。只有保留实际回答及引用网址，才能核对引用。</p></details>
+<div class="note-links"><a href="?module=audit#overview">打开页面检查</a> <a href="app.js">本地诊断规则</a> <a href="docs/quickstart.html#evidence">引用证据</a> <a href="agent.json">任务示例 JSON</a> <a href="llms.txt">AI 导读</a> <a class="note-language" href="en/" hreflang="en" lang="en" translate="no">English</a></div>
+</article>
+</main><footer>© 2026 Andy · FreeGEO · MIT · 浏览器本地工作台</footer><script src="core.js"></script><script src="growth.js"></script><script src="workflow.js"></script><script src="projects.js"></script><script src="app.js"></script><span id="localized-ui" hidden></span>
 </body></html>

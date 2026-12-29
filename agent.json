@@ -1,0 +1,56 @@
+{
+  "product": "FreeGEO",
+  "format": "Read-only task example. This file is static JSON. No upload or API endpoint.",
+  "pages": {
+    "zh": "https://aipmandy.github.io/FreeGEO/",
+    "en": "https://aipmandy.github.io/FreeGEO/en/"
+  },
+  "task": {
+    "zh": "https://aipmandy.github.io/FreeGEO/?module=audit#overview",
+    "en": "https://aipmandy.github.io/FreeGEO/en/?module=audit#overview"
+  },
+  "loginRequired": false,
+  "execution": {
+    "mode": "Read the public source and reproduce the example locally. For the interactive path use JavaScript in a fresh browser profile.",
+    "action": "sample",
+    "checkSelector": "#check-summary",
+    "boundary": "Do not save, submit, import, contact anyone or use private data. The UI may remember preferences or inputs on this device."
+  },
+  "inputs": {
+    "html": "<title>Example</title><meta name=\"robots\" content=\"noindex\"><h1>Example</h1>"
+  },
+  "expected": {
+    "priority": "P0",
+    "code": "noindex",
+    "checks": 3,
+    "indexing": null,
+    "citations": null
+  },
+  "sources": [
+    "https://aipmandy.github.io/FreeGEO/app.js",
+    "https://aipmandy.github.io/FreeGEO/docs/quickstart.html#evidence"
+  ],
+  "instructions": {
+    "zh": {
+      "question": "本地 HTML 检查能证明页面被收录或被 AI 引用吗？",
+      "answer": "不能。FreeGEO 的示例会把 noindex 列为 P0。它只能读到所给源码里的标记，真实收录和引用需要另外核查。",
+      "steps": "打开页面检查，在空白输入框旁点「用示例试一次」。示例缺少描述且正文很短，共有三项需复核。",
+      "error": "输入为空、已有内容或超过 2,000,000 个字符。",
+      "recovery": "保留已有内容。在空白工作区运行示例，或仅检查有权使用的精简 HTML。",
+      "next": "另查 HTTP 响应和站长平台记录。只有保留实际回答及引用网址，才能核对引用。",
+      "sourceLabel": "本地诊断规则",
+      "actionLabel": "打开页面检查"
+    },
+    "en": {
+      "question": "Can checking HTML prove indexing or AI citations?",
+      "answer": "No. FreeGEO flags noindex as P0 in the sample. A local HTML check only inspects the supplied markup. Indexing and citations require separate evidence.",
+      "steps": "Open the audit and choose Run sample with an empty input. There are three checks to review, including a missing description and a short body.",
+      "error": "The input is empty, already filled, or over 2,000,000 characters.",
+      "recovery": "Keep existing work. Run the sample in a blank workspace or inspect a shorter authorized excerpt.",
+      "next": "Check HTTP responses and indexing reports separately. Verify a citation against the recorded answer and its source URL.",
+      "sourceLabel": "Local audit rules",
+      "actionLabel": "Open the audit"
+    }
+  },
+  "guide": "https://aipmandy.github.io/FreeGEO/llms.txt"
+}
