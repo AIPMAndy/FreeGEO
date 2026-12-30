@@ -1,17 +1,21 @@
 # FreeGEO
 
+[AI visibility checker](https://aipmandy.github.io/FreeGEO/) · [中文可见度卡](https://aipmandy.github.io/FreeGEO/zh/) · [Sample data](https://aipmandy.github.io/FreeGEO/visibility/panel.json)
+
+High Salience, US English ChatGPT Search, September 2026. 21 categories × 100 questions. Visibility counts distinct answers listing or recommending a product. Check category and date before comparing scores. Untracked brands have unknown visibility.
+
 ## Reproduce one task / 复核一个示例
 
-[English](https://aipmandy.github.io/FreeGEO/en/) · [中文](https://aipmandy.github.io/FreeGEO/) · [agent.json](https://aipmandy.github.io/FreeGEO/agent.json)
+[English](https://aipmandy.github.io/FreeGEO/en/workspace.html) · [中文](https://aipmandy.github.io/FreeGEO/workspace.html) · [agent.json](https://aipmandy.github.io/FreeGEO/agent.json)
 
-- [Can checking HTML prove indexing or AI citations?](https://aipmandy.github.io/FreeGEO/en/?module=audit#overview) No. FreeGEO flags noindex as P0 in the sample. A local HTML check only inspects the supplied markup. Indexing and citations require separate evidence. Open the audit and choose Run sample with an empty input. There are three checks to review, including a missing description and a short body.
-- [本地 HTML 检查能证明页面被收录或被 AI 引用吗？](https://aipmandy.github.io/FreeGEO/?module=audit#overview) 不能。FreeGEO 的示例会把 noindex 列为 P0。它只能读到所给源码里的标记，真实收录和引用需要另外核查。 打开页面检查，在空白输入框旁点「用示例试一次」。示例缺少描述且正文很短，共有三项需复核。
+- [Can checking HTML prove indexing or AI citations?](https://aipmandy.github.io/FreeGEO/en/workspace.html?module=audit#overview) No. FreeGEO flags noindex as P0 in the sample. A local HTML check only inspects the supplied markup. Indexing and citations require separate evidence. Open the audit and choose Run sample with an empty input. There are three checks to review, including a missing description and a short body.
+- [本地 HTML 检查能证明页面被收录或被 AI 引用吗？](https://aipmandy.github.io/FreeGEO/workspace.html?module=audit#overview) 不能。FreeGEO 的示例会把 noindex 列为 P0。它只能读到所给源码里的标记，真实收录和引用需要另外核查。 打开页面检查，在空白输入框旁点「用示例试一次」。示例缺少描述且正文很短，共有三项需复核。
 - [Local audit rules](https://aipmandy.github.io/FreeGEO/app.js) · Check HTTP responses and indexing reports separately. Verify a citation against the recorded answer and its source URL.
 - Read-only example. No login or remote API required. Read the static example without JavaScript, or use a fresh browser for the interactive steps. The tool may remember settings locally.
 
 > 免费开源的 AI 搜索研究和验证工作台。记录真实问题、AI 回答、引用来源、改动和复测结果。
 
-- [在线工作台](https://aipmandy.github.io/FreeGEO/)：浏览器本地运行，核心功能无需注册或模型密钥。
+- [在线工作台](https://aipmandy.github.io/FreeGEO/workspace.html)：浏览器本地运行，核心功能无需注册或模型密钥。
 - [GEO 研究报告](https://aipmandy.github.io/FreeGEO/docs/research.html)：收录 29 个研究单元，解释证据来源、引用指标和可复测实验。
 - [不同 AI 入口的证据记录](https://aipmandy.github.io/FreeGEO/docs/quickstart.html#evidence)：对每个入口分别保留问题、采样条件、回答原文和实际引用网址。
 - [自有引用率示例](https://aipmandy.github.io/FreeGEO/docs/quickstart.html#example)：教学示例中，两次可判断回答里有一次自有引用，另有一次未知。示例数据不代表产品实测。

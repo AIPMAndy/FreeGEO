@@ -16,7 +16,7 @@ with sync_playwright() as p:
     page.on('pageerror',lambda error: errors.append(str(error)))
     page.on('request',lambda req: requests.append(req.url))
     page.on('dialog',lambda dialog: dialog.accept())
-    page.goto(base+'/index.html'); page.get_by_role('button',name='打开示例').click()
+    page.goto(base+'/workspace.html'); page.get_by_role('button',name='打开示例').click()
     assert 'DEMO' in page.locator('#project-name').inner_text()
     assert '50.0%' in page.locator('#panel').inner_text()
     page.get_by_role('tab',name='实验台').click(); assert '33.3 pp' in page.locator('#panel').inner_text()
@@ -36,7 +36,7 @@ with sync_playwright() as p:
     key='freegeo-project-library-v1'
     old=page.evaluate('(k)=>localStorage.getItem(k)',key)
     other=context.new_page()
-    other.goto(base+'/index.html')
+    other.goto(base+'/workspace.html')
     other.get_by_role('button',name='新建空白项目').click()
     latest=other.evaluate('(k)=>localStorage.getItem(k)',key)
     assert latest!=old
@@ -58,7 +58,7 @@ with sync_playwright() as p:
     page.emulate_media(reduced_motion='reduce')
     assert page.evaluate("getComputedStyle(document.documentElement).scrollBehavior")=='auto'
     assert page.locator('#copy-wechat').evaluate("(el)=>getComputedStyle(el).transitionDuration")=='0s'
-    assert page.locator('link[rel=canonical]').get_attribute('href')=='https://aipmandy.github.io/FreeGEO/'
+    assert page.locator('link[rel=canonical]').get_attribute('href')=='https://aipmandy.github.io/FreeGEO/workspace.html'
     assert json.loads(page.locator('script[type="application/ld+json"]').text_content())['@type']=='WebApplication'
     assert page.locator('a[href="https://x.com/AIPMAndy"]').is_visible()
     assert page.locator('a[href="https://www.a6no1.cn/"]').count()>=1

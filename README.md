@@ -1,14 +1,22 @@
-# FreeGEO · 开源 AI 搜索增长工作台
+# FreeGEO · AI Visibility Checker
+
+[English](https://aipmandy.github.io/FreeGEO/) · [中文版](https://aipmandy.github.io/FreeGEO/zh/) · [Notion](https://aipmandy.github.io/FreeGEO/check/notion.com/) · [本地工作台](https://aipmandy.github.io/FreeGEO/workspace.html)
+
+输入品牌或域名，在本地查询 ChatGPT 联网搜索样本。每个品类 100 条回答，把推荐和列为候选各计一次入选，同一回答去重。入选比例决定可见度和品类排名。提及次数另含顺带提及。来源域名按引用它的回答数单独排名。未覆盖的品牌无测量值。
+
+Data adapted from [High Salience (2026), ChatGPT Software Recommendations: 21 Categories, 2,100 Answers](https://highsalience.com/research/), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). US English, September 2026. [Snapshot and coding rules](https://huggingface.co/datasets/highsalience/chatgpt-software-recommendations). FreeGEO groups the coded observations, deduplicates cited domains by answer and calculates tied ranks. Rebuild with `python3 visibility/import.py` then `node visibility/build.js`. Search runs in the browser on this snapshot.
+
+## 开源 AI 搜索增长工作台
 
 **真实用户问题 → 证据诊断 → 可执行修复 → 固定面板复测 → 商业结果。**
 
 MIT · 浏览器本地优先 · 核心免费 · 无需注册或模型密钥 · 可选付费官方 API
 
-[在线使用](https://aipmandy.github.io/FreeGEO/) · [快速上手](docs/QUICKSTART.md) · [深度研究](docs/RESEARCH.md) · [研究网页版](https://aipmandy.github.io/FreeGEO/docs/research.html) · [研究页源码](docs/research.html) · [v0.3 对抗式验收](docs/RELEASE_V03.md) · [真实业务试点](examples/pilots/README.md) · [GEO Handbook](https://github.com/AIPMAndy/geo-handbook) · [AI酋长Andy](https://metaver.vip/) · 微信 `AIPMAndy`
+[在线使用](https://aipmandy.github.io/FreeGEO/) · [快速上手](docs/QUICKSTART.md) · [深度研究](docs/RESEARCH.md) · [研究网页版](https://aipmandy.github.io/FreeGEO/docs/research.html) · [研究页源码](docs/research.html) · [v0.3 对抗式验收](docs/RELEASE_V03.md) · [真实业务试点](examples/pilots/README.md) · [GEO Handbook](https://github.com/AIPMAndy/geo-handbook) · [AI酋长 Andy](https://metaver.vip/) · 微信 `AIPMAndy`
 
 ## 可复核示例 · Reproducible example
 
-[English](https://aipmandy.github.io/FreeGEO/en/) · [中文](https://aipmandy.github.io/FreeGEO/) · [Agent JSON](agent.json) · [AI 导读](llms.txt)
+[English](https://aipmandy.github.io/FreeGEO/en/workspace.html) · [中文](https://aipmandy.github.io/FreeGEO/workspace.html) · [Agent JSON](agent.json) · [AI 导读](llms.txt)
 
 本地 HTML 检查能证明页面被收录或被 AI 引用吗？ 不能。FreeGEO 的示例会把 noindex 列为 P0。它只能读到所给源码里的标记，真实收录和引用需要另外核查。
 
@@ -19,7 +27,7 @@ Can checking HTML prove indexing or AI citations? No. FreeGEO flags noindex as P
 
 **FreeGEO：开源 AI 搜索增长工作台，支持页面体检、引用采样、修复任务和固定面板复测。浏览器本地使用，核心功能无需账号或 API Key。｜Open-source GEO workbench**
 
-- 作者：AI酋长Andy（Andy Liu，英文名 AI Chief Andy），流量 AI 联合创始人、星觉 AI 创始人。星觉科技，北京。
+- 作者：AI酋长 Andy
 - 阅读或使用：[在线阅读/使用](https://aipmandy.github.io/FreeGEO/) · [GitHub 仓库](https://github.com/AIPMAndy/FreeGEO)
 - 联系：微信 `AIPMAndy`（备注「FreeGEO」）· [官网 metaver.vip](https://metaver.vip/) · [X @AIPMAndy](https://x.com/AIPMAndy)
 - 许可：MIT。内容免费使用；企业合作或个人陪跑请先沟通，公开页不公示价格。
@@ -112,7 +120,7 @@ python tests/browser_smoke.py
 
 原始 X 帖仍无法完整取得；研究报告使用公开大会的 29 个结构化单元作为补充，不等于原帖逐一核验。保留来源和局限，不复制未授权课件。
 
-**AI酋长Andy · 星觉科技** — [官网](https://metaver.vip/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy)
+**AI酋长 Andy · 星觉科技** — [官网](https://metaver.vip/) · 微信 `AIPMAndy` · [GitHub](https://github.com/AIPMAndy)
 
 ---
 

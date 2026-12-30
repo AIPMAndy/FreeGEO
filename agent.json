@@ -2,12 +2,12 @@
   "product": "FreeGEO",
   "format": "Read-only task example. This file is static JSON. No upload or API endpoint.",
   "pages": {
-    "zh": "https://aipmandy.github.io/FreeGEO/",
-    "en": "https://aipmandy.github.io/FreeGEO/en/"
+    "zh": "https://aipmandy.github.io/FreeGEO/workspace.html",
+    "en": "https://aipmandy.github.io/FreeGEO/en/workspace.html"
   },
   "task": {
-    "zh": "https://aipmandy.github.io/FreeGEO/?module=audit#overview",
-    "en": "https://aipmandy.github.io/FreeGEO/en/?module=audit#overview"
+    "zh": "https://aipmandy.github.io/FreeGEO/workspace.html?module=audit#overview",
+    "en": "https://aipmandy.github.io/FreeGEO/en/workspace.html?module=audit#overview"
   },
   "loginRequired": false,
   "execution": {

@@ -5,7 +5,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 import os,re,json
 root=Path(__file__).resolve().parents[1]
-html=(root/'index.html').read_text()
+html=(root/'workspace.html').read_text()
 html=re.sub(r'<link rel="stylesheet" href="style.css">',lambda _: '<style>'+(root/'style.css').read_text()+'</style>',html)
 for name in ('core.js','growth.js','workflow.js','projects.js','app.js'):
  html=html.replace(f'<script src="{name}"></script>', '<script>'+(root/name).read_text().replace('</script','<\\/script')+'</script>')
